@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(192, 206, 228)
+}
+.hand-gesture{
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 50%;
+}
+.hand-button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
