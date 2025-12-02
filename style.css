@@ -1,19 +1,77 @@
-body{
-    background-color: rgb(192, 206, 228)
-}
-.hand-gesture{
-    width: 150px;
-    height: 150px;
-    margin: 10px;
-    border-radius: 50%;
-}
-.hand-button{
-    background-color: transparent;
-    border: none;
-    cursor: pointer;
-}
-.container{
+/* ----- General Page Styling ----- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: rgb(230, 240, 255);
     display: flex;
-    justify-content: center;
+    flex-direction: column;
     align-items: center;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+/* ----- Container ----- */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* ----- Row for hand buttons ----- */
+.hand-row {
+    display: flex;
+    gap: 20px;               /* space between images */
+    margin-bottom: 20px;
+}
+
+/* ----- Hand Buttons ----- */
+.hand-button {
+    background: white;
+    border: 2px solid #444;
+    border-radius: 15px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.hand-button:hover {
+    background: rgb(220, 230, 255);
+    transform: scale(1.1);
+}
+
+.hand-gesture {
+    width: 120px;
+}
+
+/* ----- Control Buttons ----- */
+#reset-button, #Auto-play {
+    padding: 10px 20px;
+    border: none;
+    background: rgb(100, 150, 255);
+    color: white;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.2s;
+}
+
+#reset-button:hover,
+#Auto-play:hover {
+    background: rgb(70, 120, 230);
+}
+
+/* ----- Text Styling ----- */
+#winnig-statement, #result {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #222;
+    margin-top: 10px;
 }
